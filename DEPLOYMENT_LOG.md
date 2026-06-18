@@ -4,6 +4,8 @@
 
 ---
 
+link: https://notevault-secure-deployment.onrender.com
+
 ## 1. What Failed?
 
 The application was configured with hardcoded secrets and did not validate required environment variables at startup. During deployment, the service could fail when attempting database connections or JWT operations because the required configuration was not guaranteed to exist.
